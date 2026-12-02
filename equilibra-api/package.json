@@ -1,0 +1,16 @@
+{
+  "name": "equilibra",
+  "version": "1.0.0",
+  "description": "Equilibra: gestão financeira pessoal (site + API + SQLite)",
+  "private": true,
+  "main": "server.ts",
+  "scripts": {
+    "start": "node --experimental-strip-types server.ts",
+    "test": "node --experimental-strip-types --test test/api.test.ts"
+  },
+  "engines": { "node": ">=22.13" },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}

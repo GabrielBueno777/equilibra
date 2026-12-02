@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Equilibra – finanças pessoais</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <nav aria-label="Principal">
+      <div class="lgbox"><img id="navlogo" alt="Equilibra" /></div>
+      <button data-p="painel" class="on">Painel</button>
+      <button data-p="mov">Movimentações</button>
+      <button data-p="orc">Orçamento</button>
+      <button data-p="metas">Metas</button>
+      <button data-p="inv">Investimentos</button>
+      <button data-p="evo">Minha Evolução</button>
+      <button data-p="config">Minha renda e gastos</button>
+      <span class="sp"></span>
+      <span id="nuvem" class="cloud-status" role="status"
+        >Conectando ao banco…</span
+      >
+      <button id="tema">Modo escuro</button>
+      <button id="csv">Exportar CSV</button>
+      <button id="limpar">Apagar meus dados</button>
+      <button id="sair">Sair da conta</button>
+    </nav>
+    <main id="app"></main>
+    <script src="/index.ts" defer></script>
+  </body>
+</html>
